@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/profile-banner.svg" alt="Hey, I'm Utsav! Computer Science student at VIT-AP, building backend things with Java and Spring Boot." width="100%">
+  <img src="images/profile-banner.svg" alt="Hey, I'm Utsav! Computer Science student at VIT-AP, building things with Java, breaking things, and occasionally figuring out why they broke.." width="100%">
 </p>
 
 ## Things I've made
