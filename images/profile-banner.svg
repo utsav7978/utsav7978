@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171923"/><stop offset="1" stop-color="#242b45"/></linearGradient><linearGradient id="a"><stop stop-color="#8b9cff"/><stop offset="1" stop-color="#68e0cf"/></linearGradient></defs>
-<rect width="1200" height="330" rx="28" fill="url(#g)"/><circle cx="1040" cy="55" r="150" fill="#8b9cff" opacity=".10"/><circle cx="1100" cy="280" r="190" fill="#68e0cf" opacity=".08"/>
-<text x="72" y="105" fill="#fff" font-family="Arial,sans-serif" font-size="52" font-weight="700">Hey, I'm Utsav! 👋</text>
-<text x="74" y="166" fill="#c8d0e8" font-family="Arial,sans-serif" font-size="27">Computer Science student at VIT-AP</text>
-<text x="74" y="211" fill="#c8d0e8" font-family="Arial,sans-serif" font-size="25">Building backend things with Java &amp; Spring Boot.</text>
-<text x="74" y="275" fill="url(#a)" font-family="Arial,sans-serif" font-size="20">usually one bug away from a breakthrough :)</text>
-<path d="M950 220l35-35 35 35-35 35z" fill="none" stroke="#8b9cff" stroke-width="5" opacity=".8"/><circle cx="1080" cy="150" r="24" fill="none" stroke="#68e0cf" stroke-width="5"/>
-</svg>
