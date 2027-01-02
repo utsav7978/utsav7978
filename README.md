@@ -21,12 +21,3 @@
     <img src="images/stationery-api.svg" alt="Stationery Management API" width="49%">
   </a>
 </p>
-
-## Find me around
-
-<p align="center">
-  <a href="PORTFOLIO_URL"><img src="images/portfolio.svg" alt="Portfolio"></a>
-  <a href="RESUME_URL"><img src="images/resume.svg" alt="Resume"></a>
-  <a href="LINKEDIN_URL"><img src="images/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="images/email.svg" alt="Email"></a>
-</p>
