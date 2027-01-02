@@ -1,16 +1,32 @@
-## Hi there 👋
+<p align="center">
+  <img src="images/profile-banner.svg" alt="Hey, I'm Utsav! Computer Science student at VIT-AP, building backend things with Java and Spring Boot." width="100%">
+</p>
 
-<!--
-**utsav7978/utsav7978** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Things I've made
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="ORDER_PROCESSING_REPOSITORY_URL">
+    <img src="images/order-processing.svg" alt="Order Processing System" width="49%">
+  </a>
+  <a href="https://github.com/utsav7978/ai-resume-analyzer">
+    <img src="images/ai-resume-analyzer.svg" alt="AI Resume Analyzer" width="49%">
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/utsav7978/FarmaTech">
+    <img src="images/farmatech.svg" alt="FarmaTech" width="49%">
+  </a>
+  <a href="STATIONERY_API_REPOSITORY_URL">
+    <img src="images/stationery-api.svg" alt="Stationery Management API" width="49%">
+  </a>
+</p>
+
+## Find me around
+
+<p align="center">
+  <a href="PORTFOLIO_URL"><img src="images/portfolio.svg" alt="Portfolio"></a>
+  <a href="RESUME_URL"><img src="images/resume.svg" alt="Resume"></a>
+  <a href="LINKEDIN_URL"><img src="images/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="images/email.svg" alt="Email"></a>
+</p>
