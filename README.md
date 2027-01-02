@@ -5,7 +5,7 @@
 
 ## Find me around
 
-<p align="left">
+<p align="center">
   <a href="RESUME_URL">
     <img src="images/resume.png" width="32%" alt="Resume">
   </a>
