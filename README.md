@@ -7,10 +7,10 @@
 <a href="https://drive.google.com/file/d/1Plc6ZdmHB4Um7VC9rOdAtQKpvWsIuULV/view?usp=sharing"><picture><source
   media="(prefers-color-scheme: dark)" srcset="images/resumes-dark.svg"><img
   src="images/resumes-light.svg" alt="Resumes"></picture></a>
-<a href="https://www.linkedin.com/in/zaid-bin-shams/"><picture><source
+<a href="https://www.linkedin.com/in/utsav-kumar-singh/"><picture><source
   media="(prefers-color-scheme: dark)" srcset="images/linkedin-dark.svg"><img
   src="images/linkedin-light.svg" alt="LinkedIn"></picture></a>
-<a href="mailto:zaidbinshams@gmail.com"><picture><source
+<a href="mailto:utsav7978@gmail.com"><picture><source
   media="(prefers-color-scheme: dark)" srcset="images/email-dark.svg"><img
   src="images/email-light.svg" alt="Email"></picture></a>
 </p>
