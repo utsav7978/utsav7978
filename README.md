@@ -5,14 +5,14 @@
 
 ## Find me around
 
-<p align="center">
+<p align="left">
   <a href="RESUME_URL">
-    <img src="images/resume.svg" width="32%" alt="Resume">
+    <img src="images/resume.svg" width="10%" alt="Resume">
   </a>
   <a href="LINKEDIN_URL">
-    <img src="images/linkedin.svg" width="32%" alt="LinkedIn">
+    <img src="images/linkedin.svg" width="10%" alt="LinkedIn">
   </a>
   <a href="mailto:YOUR_EMAIL_ADDRESS">
-    <img src="images/email.svg" width="32%" alt="Email">
+    <img src="images/email.svg" width="10%" alt="Email">
   </a>
 </p>
