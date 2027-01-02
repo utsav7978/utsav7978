@@ -7,12 +7,12 @@
 
 <p align="center">
   <a href="RESUME_URL">
-    <img src="images/resume.png" width="32%" alt="Resume">
+    <img src="images/resume.svg" width="32%" alt="Resume">
   </a>
   <a href="LINKEDIN_URL">
-    <img src="images/linkedin.png" width="32%" alt="LinkedIn">
+    <img src="images/linkedin.svg" width="32%" alt="LinkedIn">
   </a>
   <a href="mailto:YOUR_EMAIL_ADDRESS">
-    <img src="images/email.png" width="32%" alt="Email">
+    <img src="images/email.svg" width="32%" alt="Email">
   </a>
 </p>
