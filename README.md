@@ -6,7 +6,7 @@
 <p>
 <a href="https://drive.google.com/file/d/1Plc6ZdmHB4Um7VC9rOdAtQKpvWsIuULV/view?usp=sharing"><picture><source
   media="(prefers-color-scheme: dark)" srcset="images/resumes-dark.svg"><img
-  src="images/resumes-light.svg" alt="Resumes"></picture></a>
+  src="images/resumes-light.svg" alt="Resume"></picture></a>
 <a href="https://www.linkedin.com/in/utsav-kumar-singh/"><picture><source
   media="(prefers-color-scheme: dark)" srcset="images/linkedin-dark.svg"><img
   src="images/linkedin-light.svg" alt="LinkedIn"></picture></a>
