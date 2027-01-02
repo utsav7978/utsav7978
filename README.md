@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm a Computer Science student at **VIT-AP University** who enjoys building practical applications and solving problems through code. I primarily work with **Java, Spring Boot, REST APIs, and databases**, with a strong interest in backend development and AI-powered applications.
+Believes the best way to learn something new is by building with it. Most projects start with curiosity about a technology and turn into an opportunity to experiment, explore, and learn something along the way.
 
 ## What I've Built
 
